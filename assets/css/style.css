@@ -1,18 +1,18 @@
 :root {
-  --bg: #F4F0EB;
-  --surface: #F4F0EB;
-  --surface-shift: #ECE5DE;
-  --border: #D5B0B0;
-  --border-strong: #3B3B5E;
-  --text: #1A1D46;
-  --text-muted: #3B3B5E;
-  --text-dim: rgba(59, 59, 94, 0.72);
-  --accent: #3B3B5E;
-  --accent-hover: #1A1D46;
-  --accent-active: #121536;
-  --accent-soft: rgba(213, 176, 176, 0.28);
-  --accent-border: #D5B0B0;
-  --btn-text: #F4F0EB;
+  --bg: #0B132B;
+  --surface: #1C2541;
+  --surface-shift: #1C2541;
+  --border: #3A506B;
+  --border-strong: #5BC0BE;
+  --text: #EAF0F6;
+  --text-muted: #B6C4D4;
+  --text-dim: #7C93AE;
+  --accent: #5BC0BE;
+  --accent-hover: #73D2D0;
+  --accent-active: #47A7A5;
+  --accent-soft: rgba(91, 192, 190, 0.12);
+  --accent-border: rgba(91, 192, 190, 0.45);
+  --btn-text: #0B132B;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --radius: 3px;
@@ -332,7 +332,7 @@ kbd,
 }
 
 .social-pill .pill-meta {
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(11, 19, 43, 0.78);
   font-size: 0.72rem;
   font-weight: 400;
 }
@@ -806,16 +806,16 @@ kbd,
 }
 
 .tok-kw {
-  color: var(--text);
+  color: var(--accent);
   font-weight: 600;
 }
 
 .tok-str {
-  color: var(--accent);
+  color: #9CEAE8;
 }
 
 .tok-num {
-  color: #8b5454;
+  color: var(--text);
 }
 
 .tok-com {
