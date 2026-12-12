@@ -1,14 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>About Me</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sagadat Seitzhan — Security Research Engineer focused on Network & Application Security. Technical writeups, security research, and tools.">
+  <meta name="theme-color" content="#0b0d10">
+  <title>Sagadat Seitzhan — About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-    <h1>About Me</h1>
-    <p>Your bio here.</p>
-</body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>sagadat.seitzhan</span>
+        <span class="brand-sub">/ kokpenbek</span>
+      </a>
 
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        Menu
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link is-active" data-tab="about" href="#about">
+          <span class="nav-index">01</span>
+          <span>About</span>
+        </a>
+        <a class="nav-link" data-tab="skills" href="#skills">
+          <span class="nav-index">02</span>
+          <span>Skills</span>
+        </a>
+        <a class="nav-link" data-tab="blog" href="#blog">
+          <span class="nav-index">03</span>
+          <span>Blog</span>
+        </a>
+        <a class="nav-link" data-tab="projects" href="#projects">
+          <span class="nav-index">04</span>
+          <span>Projects</span>
+        </a>
+        <a class="nav-link" data-tab="contact" href="#contact">
+          <span class="nav-index">05</span>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- ==================== 01 / ABOUT ==================== -->
+      <section id="view-about" class="view is-active" data-view="about">
+        <p class="eyebrow">01 / ABOUT // NETWORK &amp; APPLICATION SECURITY</p>
+        <h1 class="page-title">Sagadat Seitzhan</h1>
+        <p class="role-subtitle">Security Research Engineer — Network &amp; Application Security</p>
+
+        <p class="lead-bio">
+          Penetration tester, CTU in Prague Student. My work centers on vulnerability discovery, root-cause analysis, and offensive testing across web applications, APIs, and network infrastructure.
+        </p>
+
+        <div class="social-row" aria-label="Social links">
+          <a class="social-pill" href="https://github.com/kokpenbek" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <span class="pill-meta">@kokpenbek</span>
+          </a>
+          <a class="social-pill" href="https://www.linkedin.com/in/sagadat-seitzhan/" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+          </a>
+          <a class="social-pill" href="mailto:sejtzansagadat@gmail.com" target="_blank" rel="noopener noreferrer">
+            <span>Email</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== 02 / SKILLS ==================== -->
+      <section id="view-skills" class="view" data-view="skills" hidden>
+        <div class="section-header">
+          <p class="eyebrow">02 / CAPABILITIES</p>
+          <h1 class="page-title">Skills &amp; Tooling</h1>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <h2 class="card-title">Network Security</h2>
+            </div>
+            <ul class="mono-list">
+              <li>
+                <span class="skill-name">[Protocol analysis: TCP/IP, TLS, DNS, HTTP/2]</span>
+              </li>
+              <li>
+                <span class="skill-name">[Packet capture, traffic inspection &amp; pivoting]</span>
+              </li>
+              <li>
+                <span class="skill-name">[Service enumeration &amp; custom protocol probing]</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="card-title">Application Security</h2>
+            </div>
+            <ul class="mono-list">
+              <li>
+                <span class="skill-name">[Web &amp; REST/GraphQL API vulnerability testing]</span>
+              </li>
+              <li>
+                <span class="skill-name">[DAST &amp; SAST Penetration Testing]</span>
+              </li>
+              <li>
+                <span class="skill-name">[Android Applications Pentesting]</span>
+              </li>
+              <li>
+                <span class="skill-name">[Report &amp; Documentation Handling]</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="card-title">Languages &amp; Automation</h2>
+            </div>
+            <ul class="mono-list">
+              <li>
+                <span class="skill-name">[Python — PoCs, Scapy, exploit automation]</span>
+
+              </li>
+              <li>
+                <span class="skill-name">[Bash / PowerShell — enumeration &amp; triage]</span>
+
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="card-title">Tooling &amp; Environments</h2>
+            </div>
+            <ul class="mono-list">
+              <li>
+                <span class="skill-name">[Burp Suite, Nuclei, ffuf]</span>
+
+              </li>
+              <li>
+                <span class="skill-name">[Wireshark, tcpdump, tshark, nmap]</span>
+
+              </li>
+              <li>
+                <span class="skill-name">[JADX, Frida, Drozer, MobSF]</span>
+
+              </li>
+              <li>
+                <span class="skill-name">[Linux internals &amp; network namespaces]</span>
+
+              </li>
+            </ul>
+          </article>
+
+          <article class="card card-full">
+            <div class="card-head">
+              <h2 class="card-title">Experience</h2>
+            </div>
+            <ul class="mono-list">
+              <li>
+                <span class="skill-name">[Role — Penetration Tester]</span>
+
+              </li>
+              <li>
+                <span class="skill-name">[Role — Network Administrator]</span>
+
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 03 / BLOG ==================== -->
+      <section id="view-blog" class="view" data-view="blog" hidden></section>
+
+      <!-- ==================== POST READER ==================== -->
+      <section id="view-post" class="view" data-view="post" hidden>
+        <a class="back-link" href="#blog">&larr; Back to all writeups</a>
+        <article>
+          <header id="post-header" class="article-header"></header>
+          <div id="post-content" class="prose"></div>
+        </article>
+      </section>
+
+      <!-- ==================== 04 / PROJECTS ==================== -->
+      <section id="view-projects" class="view" data-view="projects" hidden>
+        <div class="section-header">
+          <p class="eyebrow">04 / PROJECTS</p>
+          <h1 class="page-title">Projects</h1>
+        </div>
+
+        <article class="card">
+          <div class="card-head">
+            <h2 class="card-title">pqc-tls-benchmark</h2>
+            <span class="badge badge-accent">Bachelor Thesis</span>
+          </div>
+          <p class="card-desc">
+            Practical Migration to Post-Quantum Cryptography: Implementing and Benchmarking Hybrid Cryptographic Schemes.
+          </p>
+          <p class="card-desc">
+            This repository contains the experimental code, raw measurement data, and analysis notebooks for the bachelor's thesis. It compares classical TLS (X25519) against hybrid post-quantum key exchange (X25519MLKEM768) in a real client–server setup, measuring handshake time, time-to-first-byte (TTFB), and on-the-wire packet sizes under different network conditions.
+          </p>
+          <div class="tag-row">
+            <span class="tag">pqc</span>
+            <span class="tag">cryptography</span>
+            <span class="tag">tls</span>
+            <span class="tag">python</span>
+            <span class="tag">wireshark</span>
+          </div>
+          <div class="social-row" style="margin-top: 1rem;">
+            <a class="social-pill" href="https://github.com/kokpenbek/pqc-tls-benchmark" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              <span class="pill-meta">kokpenbek/pqc-tls-benchmark</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== 05 / CONTACT ==================== -->
+      <section id="view-contact" class="view" data-view="contact" hidden>
+        <div class="section-header">
+          <p class="eyebrow">05 / CONTACT</p>
+          <h1 class="page-title">Contact &amp; Links</h1>
+          <p class="section-intro">
+            Direct communication channels and public profiles.
+          </p>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">sejtzansagadat@gmail.com</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-text="sejtzansagadat@gmail.com">Copy</button>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a class="contact-value" href="https://github.com/kokpenbek" target="_blank" rel="noopener noreferrer">
+                https://github.com/kokpenbek
+              </a>
+            </div>
+            <span class="badge badge-accent">Active</span>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a class="contact-value" href="https://www.linkedin.com/in/sagadat-seitzhan/" target="_blank" rel="noopener noreferrer">
+                https://www.linkedin.com/in/sagadat-seitzhan/
+              </a>
+            </div>
+            <span class="badge badge-accent">Active</span>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sagadat Seitzhan</span>
+      <div class="footer-links">
+        <a href="https://github.com/kokpenbek" target="_blank" rel="noopener noreferrer">github.com/kokpenbek</a>
+        <span>&middot;</span>
+        <span>kokpenbek.github.io</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/markdown.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
 </html>
